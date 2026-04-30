@@ -1,0 +1,23 @@
+name: date_range_picker_sheet
+description: A pretty, customizable date range picker presented as a Material bottom sheet, with an inline month calendar and quick-select chips.
+version: 0.1.0
+homepage: https://github.com/riz9882/date_range_picker_sheet
+repository: https://github.com/riz9882/date_range_picker_sheet
+issue_tracker: https://github.com/riz9882/date_range_picker_sheet/issues
+
+environment:
+  sdk: ">=3.0.0 <4.0.0"
+  flutter: ">=3.10.0"
+
+dependencies:
+  flutter:
+    sdk: flutter
+  intl: ">=0.18.0 <1.0.0"
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^5.0.0
+
+flutter:
+  uses-material-design: true

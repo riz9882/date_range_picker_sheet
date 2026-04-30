@@ -1,0 +1,40 @@
+# Files and directories created by pub.
+.dart_tool/
+.packages
+.pub/
+.pub-cache/
+build/
+pubspec.lock
+
+# Conventional directory for build outputs.
+**/build/
+
+# Directory created by dartdoc.
+doc/api/
+
+# IDE & editor files.
+.idea/
+.vscode/
+*.iml
+*.ipr
+*.iws
+
+# macOS / misc.
+.DS_Store
+*.swp
+*.log
+.flutter-plugins
+.flutter-plugins-dependencies
+
+# Example app build artifacts (keep example/lib + example/pubspec.yaml).
+example/.dart_tool/
+example/.flutter-plugins
+example/.flutter-plugins-dependencies
+example/build/
+example/pubspec.lock
+example/android/
+example/ios/
+example/web/
+example/macos/
+example/linux/
+example/windows/
