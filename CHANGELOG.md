@@ -1,5 +1,11 @@
 # Changelog
 
+## 0.1.1
+
+- Added preview screenshots (default orange theme and customized teal theme
+  with a range selected) to the README and the pub.dev screenshot carousel.
+- Added Maintainer and Contributing sections to the README.
+
 ## 0.1.0
 
 Initial release.

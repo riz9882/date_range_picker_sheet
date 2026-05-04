@@ -6,6 +6,12 @@ A pretty, customizable **date range picker** presented as a Material bottom
 sheet. Includes an inline month calendar with range highlighting, quick-select
 chips, and from/to fields.
 
+<p align="center">
+  <img src="screenshots/preview.png" alt="Default orange theme" width="280" />
+  &nbsp;&nbsp;
+  <img src="screenshots/customized.png" alt="Customized teal theme with a range selected" width="280" />
+</p>
+
 - ✅ Inline month calendar with smooth range highlight
 - ✅ Quick-select chips: *Today*, *Last week*, *Last month*
 - ✅ Fully theme-able (colors, radii, labels)
@@ -128,6 +134,30 @@ cd example
 flutter run
 ```
 
+## Maintainer
+
+This package is built and maintained by **Mohamed Rizwan**.
+
+| | |
+| --- | --- |
+| GitHub | [github.com/riz9882](https://github.com/riz9882) |
+| LinkedIn | [linkedin.com/in/mohamed-rizwan-b667a1248](https://www.linkedin.com/in/mohamed-rizwan-b667a1248) |
+| Email | [riz9882@gmail.com](mailto:riz9882@gmail.com) |
+
+## Contributing
+
+Contributions, issues, and feature requests are welcome.
+
+- **Found a bug?** Please [open an issue](https://github.com/riz9882/date_range_picker_sheet/issues) with steps to reproduce, expected vs. actual behavior, and your Flutter / Dart version (`flutter --version`).
+- **Want a feature?** Open an issue first to discuss the design before sending a pull request — this avoids wasted effort if the API needs to be shaped a particular way.
+- **Sending a PR?**
+  1. Fork the repo and create a feature branch (`git checkout -b feat/my-change`).
+  2. Run `flutter analyze` and `flutter test` — both must be green.
+  3. Update the `CHANGELOG.md` under an *Unreleased* heading describing your change.
+  4. Open the PR against `main` and link any related issue.
+
+If you find this package useful, please consider starring the [GitHub repository](https://github.com/riz9882/date_range_picker_sheet) — it helps others discover it.
+
 ## License
 
-This package is released under the [MIT License](LICENSE).
+This package is released under the [MIT License](LICENSE) © Mohamed Rizwan.
